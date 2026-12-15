@@ -1,12 +1,20 @@
 import json
 import re
 
+from bifolio.audit import audit
 from bifolio.render import build, json_ld, public_copy, render_llms_txt, render_markdown, render_text
 
 
 def test_build_writes_every_format(tmp_path, sample):
     files = {p.name for p in build(sample, tmp_path)}
     assert files == {"index.html", "llms.txt", "llms-full.txt", "resume.md", "resume.txt", "resume.json", "robots.txt"}
+
+
+def test_built_site_passes_audit(tmp_path, sample):
+    build(sample, tmp_path)
+    report = audit(tmp_path)
+    assert report.findings == []
+    assert report.score == 100
 
 
 def test_base_url_adds_sitemap_and_absolute_links(tmp_path, sample):
