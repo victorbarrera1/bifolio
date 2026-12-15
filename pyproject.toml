@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bifolio"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "One resume, two readers: build a portfolio site that people and AI agents both read correctly."
 readme = "README.md"
 license = "MIT"
