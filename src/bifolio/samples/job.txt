@@ -1,0 +1,15 @@
+Senior Backend Engineer, Payments (Lumen Pay)
+
+Lumen Pay is hiring a backend engineer to build the APIs that move money for marketplaces in Latin America.
+
+What you will do
+- Design and run REST APIs in Python for payouts, refunds and reconciliation.
+- Own PostgreSQL schemas and Kafka consumers that process millions of events a day.
+- Deploy services on Kubernetes in AWS and keep CI/CD fast.
+- Improve latency and reliability, and take part in on-call.
+
+What we look for
+- Strong Python and PostgreSQL. Experience with payments or refunds is a plus.
+- Kafka, Kubernetes and AWS.
+- Mentoring junior engineers.
+- Professional English; Spanish is a plus.
