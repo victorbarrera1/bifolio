@@ -1,0 +1,142 @@
+{
+  "basics": {
+    "name": "Camila Reyes",
+    "label": "Senior Backend Engineer",
+    "email": "camila@example.com",
+    "phone": "+56 9 5555 0100",
+    "url": "https://camila.example.com",
+    "summary": "Backend engineer who builds payment and logistics APIs in Python. Five years shipping services that move money and packages, with a habit of measuring before optimizing.",
+    "location": {
+      "city": "Valparaíso",
+      "region": "Valparaíso",
+      "countryCode": "CL"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "example-camila",
+        "url": "https://github.com/example-camila"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "example-camila",
+        "url": "https://www.linkedin.com/in/example-camila"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Lumen Pay",
+      "position": "Senior Backend Engineer",
+      "startDate": "2026-11",
+      "highlights": [
+        "Joined the payouts team."
+      ]
+    },
+    {
+      "name": "Tidepool Payments",
+      "position": "Backend Engineer",
+      "url": "https://tidepool.example.com",
+      "startDate": "2023-04",
+      "summary": "Payments startup serving small shops in Chile and Peru.",
+      "highlights": [
+        "Mentored two junior engineers through their first on-call rotations.",
+        "Built the refunds API in Python and FastAPI, now handling 40,000 refunds a month.",
+        "Cut p95 checkout latency from 900 ms to 310 ms by caching merchant settings in Redis.",
+        "Moved nightly settlement jobs from cron to Airflow, so failed runs retry and page on-call."
+      ]
+    },
+    {
+      "name": "Cerro Alegre Logistics",
+      "position": "Software Developer",
+      "startDate": "2021-03",
+      "endDate": "2023-03",
+      "summary": "Last-mile delivery company in the Valparaíso region.",
+      "highlights": [
+        "Wrote the PostgreSQL schema and Django services behind route planning for 120 drivers.",
+        "Added GitHub Actions CI with tests on every pull request, taking releases from monthly to weekly.",
+        "Built an internal dashboard in React that dispatchers use to reassign late deliveries."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Técnica del Litoral",
+      "area": "Computer Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2016",
+      "endDate": "2020"
+    }
+  ],
+  "projects": [
+    {
+      "name": "tarifa",
+      "description": "Open-source command line tool that compares shipping rates across Chilean couriers.",
+      "url": "https://github.com/example-camila/tarifa",
+      "keywords": [
+        "Python",
+        "CLI",
+        "open source"
+      ],
+      "highlights": [
+        "Used by two local shops to choose a courier per order."
+      ]
+    },
+    {
+      "name": "Plaza Board",
+      "description": "Weekend project: a board game score tracker for my friends.",
+      "keywords": [
+        "Svelte"
+      ],
+      "highlights": [
+        "Works offline on phones."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend",
+      "keywords": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "REST APIs",
+        "PostgreSQL",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Operations",
+      "keywords": [
+        "Docker",
+        "GitHub Actions",
+        "Airflow",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React",
+        "TypeScript"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "2024-06"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional working proficiency"
+    }
+  ]
+}

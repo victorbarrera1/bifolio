@@ -111,3 +111,12 @@ def test_report_dict(tmp_path):
     data = audit(tmp_path).to_dict()
     assert set(data) == {"root", "score", "errors", "warnings", "checked", "findings"}
     assert data["findings"][0]["code"]
+
+
+def test_example_spa_portfolio_is_flagged():
+    from pathlib import Path
+
+    example = Path(__file__).resolve().parent.parent / "examples" / "spa-portfolio"
+    report = audit(example)
+    assert {"H006", "J001", "L004", "C001"} <= codes(report)
+    assert not any(f.code == "C003" and f.file == "index.html" for f in report.findings)
