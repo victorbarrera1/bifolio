@@ -1,0 +1,39 @@
+name: bifolio audit
+description: Check that a portfolio site is readable by people, ATS parsers and AI agents (llms.txt, JSON-LD, consistency).
+author: Víctor Barrera
+branding:
+  icon: user-check
+  color: blue
+
+inputs:
+  path:
+    description: Folder with the built site (index.html, llms.txt, resume.json...).
+    required: false
+    default: _site
+  strict:
+    description: Fail on warnings too.
+    required: false
+    default: "false"
+  python-version:
+    description: Python version used to run bifolio.
+    required: false
+    default: "3.12"
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: ${{ inputs.python-version }}
+    - name: Install bifolio
+      shell: bash
+      run: python -m pip install --quiet "${{ github.action_path }}"
+    - name: Audit
+      shell: bash
+      env:
+        BIFOLIO_PATH: ${{ inputs.path }}
+        BIFOLIO_STRICT: ${{ inputs.strict }}
+      run: |
+        args=("$BIFOLIO_PATH")
+        if [ "$BIFOLIO_STRICT" = "true" ]; then args+=(--strict); fi
+        bifolio audit "${args[@]}"
